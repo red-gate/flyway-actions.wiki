@@ -1,0 +1,3 @@
+- Create a new full-version tag (e.g. `v1.2.3`)
+  - This will trigger the automated release workflow
+- Modify release notes for the new release as needed
